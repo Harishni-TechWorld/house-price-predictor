@@ -12,7 +12,7 @@ st.set_page_config(
 
 @st.cache_resource
 def load_bundle():
-  return joblib.load("house_price_bundle.joblib")
+  return joblib.load("house-price-app/house_price_bundle.joblib")
 
 
 bundle = load_bundle()
